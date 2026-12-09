@@ -19,6 +19,6 @@
   },
   "dependencies": {
     "@helmrun/shared": "workspace:*",
-    "ioredis": "6.0.0"
+    "ioredis": "6.1.1"
   }
 }
